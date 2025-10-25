@@ -37,7 +37,7 @@ export class UIController {
         
         setTimeout(() => {
             this.elements.gameOverMenu.classList.remove('cooldown'); // re-enable clicks after cooldown
-        }, 1500);
+        }, 2000);
         
         this.levelFadeTimeout = setTimeout(() => {
             this.elements.levelDisplay.classList.add('hidden');
